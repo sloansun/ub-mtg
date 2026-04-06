@@ -11,7 +11,6 @@ public class PlayerRandomAssignment
     //methods
     public void DeckParamAssignment(int numOfPlayers)
     {
-        numOfPlayers = 12;
 
         List<List<string>> players = new List<List<string>>();
         Random rand = new Random();
@@ -44,7 +43,7 @@ class Program
     static void Main(string[] args)
     {
         PlayerRandomAssignment assignment = new PlayerRandomAssignment();
-        assignment.DeckParamAssignment(12);
+        assignment.DeckParamAssignment(10);
 
         Console.ReadLine();
     }
